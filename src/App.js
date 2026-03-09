@@ -3,7 +3,7 @@ import NewExpense from './components/newExpense/NewExpense'
 
 const App = ()=> {
 
-// testing
+// testing this is development branch
 
   const addExpenseHandeler =(expense) =>{
     console.log(expense)
