@@ -4,8 +4,10 @@ import NewExpense from './components/newExpense/NewExpense'
 const App = ()=> {
 
 // testing this is development branch
+  // this is to check the conflits flow 
 
   const addExpenseHandeler =(expense) =>{
+    
     console.log(expense)
   }
   const expenses = [
