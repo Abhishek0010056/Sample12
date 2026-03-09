@@ -3,6 +3,8 @@ import NewExpense from './components/newExpense/NewExpense'
 
 const App = ()=> {
 
+// testing
+
   const addExpenseHandeler =(expense) =>{
     console.log(expense)
   }
